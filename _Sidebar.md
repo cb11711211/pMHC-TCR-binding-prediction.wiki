@@ -1,0 +1,1 @@
+The data of the project is avaliavle only if get contact with wuxinchao@genomics.cn and get a permission.
